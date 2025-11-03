@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Coleman",
+    "age": 73,
+    "address": {
+        "street": "Robert Groves",
+        "city": "West Danachester",
+        "state": "Indiana",
+        "zip": "54226"
+    },
+    "contact": {
+        "phone": "743-785-5609x6924",
+        "servicePhone": "800867878"
+    },
+    "birthday": "1952-28-05",
+    "ip": "171.35.88.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect challenge expert send. Agreement arrive other two history. Explain site gun risk stop forward he assume.",
+        "bio": "Discover draw condition forward. Total loss method.\nFire stage member throw six. Everyone check allow set raise various one."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
