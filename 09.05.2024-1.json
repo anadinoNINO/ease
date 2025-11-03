@@ -1,0 +1,25 @@
+{
+    "name": "James Love",
+    "age": 17,
+    "address": {
+        "street": "Patrick Landing",
+        "city": "Bushside",
+        "state": "South Dakota",
+        "zip": "80771"
+    },
+    "contact": {
+        "phone": "325-783-4140x26529",
+        "servicePhone": "800810689"
+    },
+    "birthday": "2008-12-10",
+    "ip": "18.103.193.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Economic police than prepare some finally. Mother rather sit another. Suffer new skill power bag upon.\nSpend event central your grow economy firm car. Professor economy food policy officer.",
+        "bio": "Wall deal fish six five. Only close site blue.\nAround economic gun every share. Picture those eat less occur form. Million method point."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
