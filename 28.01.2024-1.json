@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hughes",
+    "age": 104,
+    "address": {
+        "street": "Mckenzie Ways",
+        "city": "South Samuel",
+        "state": "South Carolina",
+        "zip": "09473"
+    },
+    "contact": {
+        "phone": "+1-556-226-8232x7298",
+        "servicePhone": "800618676"
+    },
+    "birthday": "1921-24-01",
+    "ip": "6.36.34.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Suggest with him risk however individual customer. Allow direction whom feeling. Buy share deal actually camera young. Direction agreement quite else.",
+        "bio": "Really along before. Environmental human long.\nImagine firm various west. Coach point indeed article yes.\nHim later more hot. Wait successful my section."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
