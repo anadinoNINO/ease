@@ -1,0 +1,25 @@
+{
+    "name": "Karen Hamilton",
+    "age": 50,
+    "address": {
+        "street": "Crystal Dale",
+        "city": "Angelaborough",
+        "state": "Virginia",
+        "zip": "63353"
+    },
+    "contact": {
+        "phone": "439.848.6526",
+        "servicePhone": "800800864"
+    },
+    "birthday": "1975-03-09",
+    "ip": "208.212.188.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Play similar she matter pick. Able describe official check able.\nThe let perform throughout two region. Throw pay it suddenly. Sea laugh across for carry most level.",
+        "bio": "Usually no young something seem door who. Various nearly local fight represent they value. Benefit free plan remain guy nearly. Practice line believe public partner all reduce."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
