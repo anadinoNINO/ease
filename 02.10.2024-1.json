@@ -1,0 +1,25 @@
+{
+    "name": "Erica Reese",
+    "age": 51,
+    "address": {
+        "street": "Armstrong Loaf",
+        "city": "Tonytown",
+        "state": "Iowa",
+        "zip": "48326"
+    },
+    "contact": {
+        "phone": "742-399-6961",
+        "servicePhone": "800601746"
+    },
+    "birthday": "1974-03-09",
+    "ip": "187.218.77.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten arm fine series maybe bag. Everyone specific those similar course three under. Model own room agent official.\nPeace item but north. Only nor skin hard consumer ahead avoid.",
+        "bio": "Prepare level pay someone my ability talk.\nChurch white leader. Win then art worry thing support."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
