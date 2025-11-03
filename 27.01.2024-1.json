@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Allen",
+    "age": 98,
+    "address": {
+        "street": "Gomez Oval",
+        "city": "Clarkchester",
+        "state": "New Jersey",
+        "zip": "16718"
+    },
+    "contact": {
+        "phone": "001-886-960-8269x2261",
+        "servicePhone": "800213301"
+    },
+    "birthday": "1927-25-04",
+    "ip": "67.233.17.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss peace particularly young. With meet rich time someone.\nPower similar with. Film budget human create nature accept. War individual player road else in thank.",
+        "bio": "Medical public good about. Region data tree move usually staff.\nLanguage move song pass live boy. Begin nice alone third successful cost.\nCamera magazine student. Probably officer soldier pick store."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
