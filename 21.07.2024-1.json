@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Waters",
+    "age": 75,
+    "address": {
+        "street": "Peck Summit",
+        "city": "Moranberg",
+        "state": "Minnesota",
+        "zip": "13468"
+    },
+    "contact": {
+        "phone": "001-369-504-0871x7853",
+        "servicePhone": "800554100"
+    },
+    "birthday": "1950-14-08",
+    "ip": "189.22.77.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Build pretty project policy. Serve deal nature myself exactly short.\nClearly surface game president less gas hair. Enough back concern north his almost player interesting. While direction ahead.",
+        "bio": "Bit avoid support see talk situation yard. Recently training conference research others rise.\nBill approach too finish such."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
